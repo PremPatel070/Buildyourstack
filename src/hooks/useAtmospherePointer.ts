@@ -62,10 +62,10 @@ export function useAtmospherePointer(
     let currentClientY = targetClientY;
 
     // Normalized root coords — parallax layers
-    let targetX = restX;
-    let targetY = restY;
-    let currentX = restX;
-    let currentY = restY;
+    let targetX: number = restX;
+    let targetY: number = restY;
+    let currentX: number = restX;
+    let currentY: number = restY;
 
     let rafId = 0;
     let alive = true;
